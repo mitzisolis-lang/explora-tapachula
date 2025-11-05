@@ -1,0 +1,13 @@
+[
+  {
+    "id": "P001",
+    "nombre_es": "Parque Central Miguel Hidalgo",
+    "nombre_en": "Miguel Hidalgo Central Park",
+    "img": "assets/img/P001.jpg",
+    "qr_card": "assets/img/P001_qr.png",
+    "model": "assets/models/P001.glb",
+    "audio": "assets/audio/P001.wav",
+    "desc_es": "Descripcion",
+    "desc_en": "Description"
+  }
+]
